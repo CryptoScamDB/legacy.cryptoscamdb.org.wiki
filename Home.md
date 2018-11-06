@@ -7,7 +7,7 @@ The blacklist data can be found [here](https://github.com/cryptoscamdb/blacklist
 
 #### Contact Us
 
-You can reach us via email at contact@cryptoscamdb.org or Twitter @cryptoscamdb
+You can reach us via email at contact@cryptoscamdb.org or Twitter [@CryptoScamDB](https://twitter.com/cryptoscamdb)
 
 #### Other Links
 All links: https://github.com/CryptoScamDB/links
